@@ -1,0 +1,30 @@
+[submodule "arqdsw2_meubanco"]
+	path = arqdsw2_meubanco
+	url = https://github.com/jpandolpho/arqdsw2_meubanco
+[submodule "arqdsw2_mala_direta"]
+	path = arqdsw2_mala_direta
+	url = https://github.com/jpandolpho/arqdsw2_mala_direta
+[submodule "arqdsw2_microblog"]
+	path = arqdsw2_microblog
+	url = https://github.com/jpandolpho/arqdsw2_microblog
+[submodule "arqdsw2_helpdesk"]
+	path = arqdsw2_helpdesk
+	url = https://github.com/jpandolpho/arqdsw2_helpdesk
+[submodule "arqdsw2_transferencia_bancaria"]
+	path = arqdsw2_transferencia_bancaria
+	url = https://github.com/jpandolpho/arqdsw2_transferencia_bancaria
+[submodule "arqdsw2_sistema_pedidos"]
+	path = arqdsw2_sistema_pedidos
+	url = https://github.com/jpandolpho/arqdsw2_sistema_pedidos
+[submodule "arqdsw2_upload_arquivos"]
+	path = arqdsw2_upload_arquivos
+	url = https://github.com/jpandolpho/arqdsw2_upload_arquivos
+[submodule "arqdsw2_projeto_av1"]
+	path = arqdsw2_projeto_av1
+	url = https://github.com/jpandolpho/arqdsw2_projeto_av1
+[submodule "arqdsw2_taskAPI"]
+	path = arqdsw2_taskAPI
+	url = https://github.com/jpandolpho/arqdsw2_taskAPI
+[submodule "arqdsw2_projetoAPIRest"]
+	path = arqdsw2_projetoAPIRest
+	url = https://github.com/jpandolpho/arqdsw2_projetoAPIRest

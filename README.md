@@ -1,0 +1,2 @@
+# ARQDSW2
+Repositório contendo os projetos desenvolvidos durante a disciplina ARQDSW2 - Desenvolvimento de Software para Web 2 no semestre 2025-1 do IFSP - Campus Araraquara, ministrada pelo professor Henrique Galati.
